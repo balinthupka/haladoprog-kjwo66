@@ -1,0 +1,16 @@
+Feldolgozott üzenetek száma: 120 db
+Spam: 60 db | Nem spam: 60 db
+
+Leggyakoribb spam szavak:
+  - most: 20 db
+  - ingyen: 13 db
+  - linken: 11 db
+  - kattints: 10 db
+  - azonnal: 10 db
+  - ezen: 9 db
+  - csak: 8 db
+  - erositsd: 7 db
+
+Modellek pontossága:
+  - Logisztikus regresszió: 96.67%
+  - Döntési fa: 83.33%
